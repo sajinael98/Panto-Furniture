@@ -1,8 +1,14 @@
-import React from 'react'
+import { AppShell } from '@mantine/core'
+import Header from './components/Header'
+import Main from './components/Main'
 
 const App = () => {
   return (
-    <div>App</div>
+    <AppShell header={{ height: 60 }} padding="xl">
+      <Header />
+
+      <Main />
+    </AppShell>
   )
 }
 
