@@ -51,8 +51,11 @@ const BestSellingProductsSection = () => {
       style={(theme) => ({
         marginLeft: `calc(-1 * ${theme.spacing.xl})`,
         marginRight: `calc(-1 * ${theme.spacing.xl})`,
-        paddingBlock: theme.spacing.xl,
       })}
+      py={{
+        base: 'xl',
+        md: 'calc(var(--mantine-spacing-xl) * 1.5)',
+      }}
     >
       <Title
         order={2} // h2

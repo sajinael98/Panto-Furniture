@@ -25,7 +25,7 @@ const features = [
 const WhyChooseUs = () => {
   return (
     <Flex
-      my={{
+      py={{
         base: 'calc(var(--mantine-spacing-lg) * 2)',
         md: 'calc(var(--mantine-spacing-lg) * 6)',
       }}
