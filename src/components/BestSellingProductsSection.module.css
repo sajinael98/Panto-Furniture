@@ -1,0 +1,21 @@
+.category-list {
+  background-color: var(--mantine-color-gray-1);
+  padding: var(--mantine-spacing-xs);
+  border-radius: var(--mantine-radius-xl);
+  width: fit-content;
+  margin-inline: auto;
+  margin-bottom: 80px;
+}
+
+.category-tab {
+  background-color: transparent;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+
+  &[data-active] {
+    color: var(--mantine-color-black);
+    background-color: var(--mantine-color-white);
+    box-shadow: var(--mantine-shadow-sm);
+  }
+}
