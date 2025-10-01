@@ -2,6 +2,7 @@ import { AppShell } from '@mantine/core'
 import Hero from './Hero'
 import WhyChooseUs from './WhyChooseUs'
 import BestSellingProductsSection from './BestSellingProductsSection'
+import ExperienceSection from './ExperienceSection'
 
 const Main = () => {
   return (
@@ -11,6 +12,8 @@ const Main = () => {
       <WhyChooseUs />
 
       <BestSellingProductsSection />
+
+      <ExperienceSection />
     </AppShell.Main>
   )
 }

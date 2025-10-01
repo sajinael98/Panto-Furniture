@@ -1,0 +1,46 @@
+.experiance-image-container {
+  position: relative;
+
+  &::after,
+  &::before {
+    content: '';
+    position: absolute;
+    border-radius: var(--mantine-radius-xl);
+    background-color: var(--mantine-color-gray-0);
+    z-index: -1;
+    transition:
+      transform 0.3s ease,
+      opacity 0.3s ease;
+  }
+
+  &::after {
+    width: 80%;
+    max-width: 495px;
+    height: 301px;
+    top: 50%;
+    right: -61px;
+    transform: translateY(-50%);
+  }
+
+  &::before {
+    width: 80%;
+    max-width: 495px;
+    height: 422px;
+    top: -66px;
+    left: -38px;
+  }
+  & .experiance-image {
+    position: relative;
+    aspect-ratio: 629 / 445;
+    width: 100%;
+    object-fit: cover;
+    border-radius: var(--mantine-radius-xl);
+  }
+}
+
+@media (max-width: 768px) {
+  .experiance-image-container::after,
+  .experiance-image-container::before {
+    display: none;
+  }
+}
