@@ -4,6 +4,7 @@ import WhyChooseUs from './WhyChooseUs'
 import BestSellingProductsSection from './BestSellingProductsSection'
 import ExperienceSection from './ExperienceSection'
 import MaterialsShowcaseSection from './materials-showcase-section'
+import ClientReviewSection from './client-review-section/ClientReviewSection'
 
 const Main = () => {
   return (
@@ -17,6 +18,8 @@ const Main = () => {
       <ExperienceSection />
 
       <MaterialsShowcaseSection />
+
+      <ClientReviewSection />
     </AppShell.Main>
   )
 }
