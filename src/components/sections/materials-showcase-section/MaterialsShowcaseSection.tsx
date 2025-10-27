@@ -1,8 +1,8 @@
 import { Box, Flex, Grid, Image, Text, Title } from '@mantine/core'
-import SectionLink from '../SectionLink'
 import image1 from '@/assets/Group 48095417.png'
 import image2 from '@/assets/Group 48095419.png'
 import image3 from '@/assets/Rectangle 1446.png'
+import SectionLink from '../../ui/SectionLink'
 
 const MaterialsShowcaseSection = () => {
   return (

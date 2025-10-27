@@ -9,7 +9,14 @@ interface TestimonialProps {
   avatar: string
 }
 
-const TestimonialCard = ({ name, role, message, rating, image, avatar }: TestimonialProps) => {
+const TestimonialCard = ({
+  name,
+  role,
+  message,
+  rating,
+  image,
+  avatar,
+}: TestimonialProps) => {
   return (
     <Card radius="lg" shadow="lg" h={506} w="100%" pos="relative">
       <Image

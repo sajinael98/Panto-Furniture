@@ -1,7 +1,7 @@
 import { Box, Flex, Image, Text, Title } from '@mantine/core'
-import SectionLink from './SectionLink'
 import image from '@/assets/Rectangle-1446.png'
 import classes from './ExperienceSection.module.css'
+import SectionLink from '../../ui/SectionLink'
 
 const ExperienceSection = () => {
   return (

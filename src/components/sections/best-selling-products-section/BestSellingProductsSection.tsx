@@ -1,11 +1,12 @@
-import { Box, Button, Tabs, Text, Title } from '@mantine/core'
-import productImage1 from '../assets/p-1.png'
-import productImage2 from '../assets/p-2.png'
-import productImage3 from '../assets/p-3.png'
-import productImage4 from '../assets/p-4.png'
+import { Box, Button, Tabs, Title } from '@mantine/core'
+import productImage1 from '@/assets/p-1.png'
+import productImage2 from '@/assets/p-2.png'
+import productImage3 from '@/assets/p-3.png'
+import productImage4 from '@/assets/p-4.png'
 import classes from './BestSellingProductsSection.module.css'
-import ProductCarousel from './ProductCarousel'
+
 import { IconArrowRight } from '@tabler/icons-react'
+import ProductCarousel from './ProductCarousel'
 
 const categories = ['Chair', 'Beds', 'Sofa', 'Lamp']
 
@@ -51,9 +52,8 @@ const BestSellingProductsSection = () => {
       style={(theme) => ({
         marginLeft: `calc(-1 * ${theme.spacing.xl})`,
         marginRight: `calc(-1 * ${theme.spacing.xl})`,
-        paddingBlock: "calc(var(--mantine-spacing-xl) * 1.5)"
+        paddingBlock: 'calc(var(--mantine-spacing-xl) * 1.5)',
       })}
-      
     >
       <Title
         order={2} // h2

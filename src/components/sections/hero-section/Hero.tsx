@@ -2,8 +2,7 @@ import heroImg from '@/assets/rectangle-1441.png'
 import { ActionIcon, Box, Text, TextInput, Title } from '@mantine/core'
 import { IconSearch } from '@tabler/icons-react'
 
-// SearchBar Component
-function SearchBar() {
+const SearchBar = () => {
   return (
     <TextInput
       mt="xl"
@@ -29,7 +28,6 @@ function SearchBar() {
   )
 }
 
-// Hero Component
 const Hero = () => {
   return (
     <Box
@@ -42,13 +40,12 @@ const Hero = () => {
         flexDirection: 'column',
         justifyContent: 'flex-start',
         alignItems: 'center',
-        paddingTop: '100px', // mobile
+        paddingTop: '100px',
         [`@media (min-width: ${theme.breakpoints.md})`]: {
-          paddingTop: '160px', // desktop
+          paddingTop: '160px',
         },
       })}
     >
-      {/* الخلفية */}
       <Box
         component="img"
         src={heroImg}
@@ -67,7 +64,6 @@ const Hero = () => {
         })}
       />
 
-      {/* Overlay غامق */}
       <Box
         style={{
           position: 'absolute',
@@ -77,7 +73,6 @@ const Hero = () => {
         }}
       />
 
-      {/* Gradient أبيض تحت */}
       <Box
         style={{
           position: 'absolute',
@@ -90,7 +85,6 @@ const Hero = () => {
         }}
       />
 
-      {/* المحتوى */}
       <Box pos="relative" c="white" ta="center" px="md" style={{ zIndex: 1 }}>
         <Title
           order={1}

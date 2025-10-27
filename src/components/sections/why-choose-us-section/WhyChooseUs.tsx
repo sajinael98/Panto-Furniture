@@ -22,7 +22,7 @@ const features = [
   },
 ]
 
-const WhyChooseUs = () => {
+const WhyChooseUsSection = () => {
   return (
     <Flex
       direction={{ base: 'column', md: 'row' }}
@@ -50,4 +50,4 @@ const WhyChooseUs = () => {
   )
 }
 
-export default WhyChooseUs
+export default WhyChooseUsSection
