@@ -3,10 +3,15 @@ import {
   AppShell,
   Badge,
   Box,
+  Burger,
+  Drawer,
   Group,
+  Stack,
   Text,
   ThemeIcon,
+  rem,
 } from '@mantine/core'
+import { useDisclosure } from '@mantine/hooks'
 import { IconChevronDown, IconShoppingBag } from '@tabler/icons-react'
 
 const links = [
@@ -17,6 +22,8 @@ const links = [
 ]
 
 const Header = () => {
+  const [opened, { toggle, close }] = useDisclosure(false)
+
   return (
     <AppShell.Header
       withBorder={false}
@@ -28,12 +35,10 @@ const Header = () => {
       }}
     >
       <Group h="100%" px="md" justify="space-between">
-        {/* Logo */}
-        <Text fw={700} fz={28} span>
+        <Text fw={700} fz={28} span c="white">
           Panto
         </Text>
 
-        {/* Links */}
         <Group gap="xl" visibleFrom="md">
           {links.map((link) => (
             <Anchor
@@ -41,7 +46,7 @@ const Header = () => {
               style={{ minHeight: 22, display: 'flex', alignItems: 'center' }}
               component="button"
               underline="never"
-              c="dark"
+              c="white"
               fz={14}
               fw={500}
             >
@@ -57,24 +62,63 @@ const Header = () => {
           ))}
         </Group>
 
-        {/* Cart */}
-        <Box pos="relative" w={24} h={24}>
-          <IconShoppingBag size={24} />
+        <Group gap="md">
+          <Box pos="relative" w={24} h={24}>
+            <IconShoppingBag size={24} color="white" />
+            <Badge
+              color="red"
+              size="sm"
+              style={{
+                position: 'absolute',
+                top: 0,
+                right: 0,
+                transform: 'translate(50%, -10%)',
+              }}
+            >
+              0
+            </Badge>
+          </Box>
 
-          <Badge
-            color="red"
+          <Burger
+            opened={opened}
+            onClick={toggle}
+            hiddenFrom="md"
+            color="white"
             size="sm"
-            style={{
-              position: 'absolute',
-              top: 0,
-              right: 0,
-              transform: 'translate(50%, -10%)',
-            }}
-          >
-            0
-          </Badge>
-        </Box>
+          />
+        </Group>
       </Group>
+
+      <Drawer
+        opened={opened}
+        onClose={close}
+        padding="xl"
+        size="xs"
+        title="Menu"
+        overlayProps={{ opacity: 0.55, blur: 3 }}
+      >
+        <Stack>
+          {links.map((link) => (
+            <Anchor
+              key={link.label}
+              onClick={close}
+              underline="never"
+              c="dark"
+              fz="md"
+              fw={500}
+            >
+              <Group gap={6}>
+                {link.label}
+                {link.withIcon && (
+                  <ThemeIcon variant="transparent" size={18} c="gray">
+                    <IconChevronDown size={16} />
+                  </ThemeIcon>
+                )}
+              </Group>
+            </Anchor>
+          ))}
+        </Stack>
+      </Drawer>
     </AppShell.Header>
   )
 }
