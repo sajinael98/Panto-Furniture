@@ -25,12 +25,12 @@ const features = [
 const WhyChooseUs = () => {
   return (
     <Flex
-      py={{
-        base: 'calc(var(--mantine-spacing-lg) * 2)',
-        md: 'calc(var(--mantine-spacing-lg) * 6)',
-      }}
       direction={{ base: 'column', md: 'row' }}
       gap={'md'}
+      py={{
+        base: 'calc(var(--mantine-spacing-xl) * 2)',
+        md: 'calc(var(--mantine-spacing-xl) * 4)',
+      }}
     >
       <Flex
         flex={1}

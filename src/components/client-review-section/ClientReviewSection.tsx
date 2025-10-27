@@ -39,7 +39,14 @@ export const testimonials = [
 
 const ClientReviewSection = () => {
   return (
-    <Box>
+    <Box
+      pt={{
+        md: 'calc(var(--mantine-spacing-xl) * 7)',
+      }}
+      pb={{
+        md: 'calc(var(--mantine-spacing-xl) * 5)',
+      }}
+    >
       <Text
         c="orange"
         tt="uppercase"

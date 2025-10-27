@@ -7,12 +7,20 @@ const ExperienceSection = () => {
   return (
     <Flex
       direction={{ base: 'column', md: 'row' }}
-      py={{
-        base: 'calc(var(--mantine-spacing-lg) * 2)',
-        md: 'calc(var(--mantine-spacing-xl) * 8)',
-      }}
       justify="space-between"
       gap="md"
+      pt={{
+        base: 'md',
+        md: 'calc(var(--mantine-spacing-xl) * 9)',
+      }}
+      pb={{
+        base: 'md',
+        md: 'calc(var(--mantine-spacing-xl) * 8)',
+      }}
+      mb={{
+        base: 'lg',
+        md: 0,
+      }}
     >
       <Box className={classes['experiance-image-container']}>
         <Image className={classes['experiance-image']} src={image} />

@@ -11,6 +11,10 @@ const MaterialsShowcaseSection = () => {
       justify="space-between"
       align="center"
       gap="md"
+      mb={{
+        base: 'lg',
+        md: 0,
+      }}
     >
       <Box>
         <Text
